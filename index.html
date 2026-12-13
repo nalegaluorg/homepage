@@ -404,8 +404,6 @@
     .format-card p {
       font-size: 0.92rem; color: var(--text-mid); line-height: 1.7; flex: 1;
     }
-    .format-card .format-guides { flex: none; margin-top: 1rem; }
-    .format-guides a { color: var(--teal); }
     .format-card .format-tags {
       display: flex; flex-wrap: wrap; gap: 6px; margin-top: 1.2rem;
     }
@@ -414,6 +412,8 @@
       padding: 3px 10px; border-radius: 100px;
       background: var(--cream2); color: var(--text-mid); border: 1px solid var(--border);
     }
+    a.tag { color: var(--teal); text-underline-offset: 2px; }
+    a.tag:hover { border-color: currentColor; }
     .format-link {
       display: inline-flex; align-items: center; gap: 6px;
       margin-top: 1.4rem;
@@ -835,24 +835,20 @@
         <div class="format-icon mcp">
           <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="oklch(45% 0.13 285)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 2v6M15 2v6"/><path d="M6 8h12v3a6 6 0 0 1-12 0z"/><path d="M12 17v5"/></svg>
         </div>
-        <div class="format-sub">MCP / Wyszukiwarka na żywo</div>
-        <h3>Prawo na żywo dla asystentów AI</h3>
+        <div class="format-sub">MCP / Asystenci AI</div>
+        <h3>Prawo w czacie</h3>
         <p>
-          Hostowany serwer MCP z semantycznym wyszukiwaniem obowiązujących ustaw i dekretów. Zamiast pobierać pliki, Twój asystent AI odpytuje prawo w czasie rzeczywistym i cytuje konkretny artykuł — z linkiem do źródła i powiązanym orzecznictwem. Bez klucza API, za darmo, zawsze na aktualnym stanie prawnym.
+          AI cytuje aktualne przepisy, wskazuje powiązane orzeczenia i podaje linki do źródeł.
+          Bez opłat i klucza API.
         </p>
         <div class="format-tags">
-          <span class="tag">Wyszukiwanie semantyczne</span>
-          <span class="tag">Cytowania artykułów</span>
-          <span class="tag">Orzecznictwo</span>
-          <span class="tag">Claude</span>
-          <span class="tag">ChatGPT</span>
-          <span class="tag">Gemini</span>
-          <span class="tag">Grok</span>
-          <span class="tag">Grok Build</span>
+          <a class="tag" href="docs.html#chatgpt">ChatGPT</a>
+          <a class="tag" href="docs.html#mcp-podlacz">Claude</a>
+          <a class="tag" href="docs.html#mcp-gemini">Gemini</a>
+          <a class="tag" href="docs.html#mcp-grok">Grok</a>
         </div>
-        <p class="format-guides">Zobacz, jak dodać Nalegalu do <a href="docs.html#chatgpt">ChatGPT</a> lub <a href="docs.html#mcp-grok-build">Grok Build</a>.</p>
         <a href="docs.html#mcp" class="format-link">
-          Jak podłączyć asystenta AI
+          Jak podłączyć AI
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
         </a>
       </div>
