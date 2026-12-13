@@ -26,7 +26,10 @@ MCP (Model Context Protocol) to otwarty standard łączenia asystentów AI z zew
 - Endpoint: https://mcp.nalegalu.org/mcp
 - Transport: streamable HTTP, bez uwierzytelniania, bez klucza API.
 - Koszt: darmowy, zabezpieczony limitami zapytań.
-- Działa z: Claude, ChatGPT, Gemini i innymi klientami MCP.
+- Instrukcje podłączenia obejmują Claude, ChatGPT, Groka, Gemini i inne klienty MCP.
+- W Grok Build otwórz https://grok-build.directory/plugins/nalegalu i wybierz Add to Grok Build. Na stronie znajdziesz też konfigurację do pliku `mcp.json`.
+- W czacie Grok wybierz New Connector → Custom na https://grok.com/connectors. W planach Business i Enterprise serwer dodaje najpierw administrator.
+- W Gemini na koncie osobistym wybierz Ustawienia → Połączone aplikacje → Custom apps i wklej adres serwera MCP. W Gemini Team Standard i Premium połączeniem zarządza administrator. Dokumentacja obejmuje również Antigravity CLI i Gemini CLI.
 - Dokumentacja i instrukcja podłączenia: https://nalegalu.org/docs.html#mcp
 
 Narzędzia serwera MCP:

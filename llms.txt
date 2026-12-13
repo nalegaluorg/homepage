@@ -6,7 +6,8 @@ nalegalu.org to publiczna strona projektu. Dane i narzędzia znajdują się w os
 
 ## Serwer MCP (dla asystentów AI)
 
-- [Nalegalu MCP — dokumentacja](https://nalegalu.org/docs.html#mcp): Jak podłączyć hostowany serwer MCP do Claude, ChatGPT lub Gemini. Endpoint: https://mcp.nalegalu.org/mcp (streamable HTTP, bez uwierzytelniania, darmowy z limitami zapytań). Semantyczna wyszukiwarka obowiązujących ustaw z cytowaniem konkretnego artykułu i powiązanym orzecznictwem.
+- [Nalegalu MCP — dokumentacja](https://nalegalu.org/docs.html#mcp): Jak podłączyć serwer MCP do Claude, ChatGPT, Groka i Gemini. Endpoint: https://mcp.nalegalu.org/mcp (streamable HTTP, bez uwierzytelniania, darmowy z limitami zapytań). Semantyczna wyszukiwarka obowiązujących ustaw z cytowaniem konkretnego artykułu i powiązanym orzecznictwem.
+- [Nalegalu w Grok Build Directory](https://grok-build.directory/plugins/nalegalu) — instalacja serwera MCP przyciskiem „Add to Grok Build”.
 - Narzędzia MCP: `search_law` (wyszukiwanie semantyczne), `get_article` (treść artykułu), `related_cases` (powiązane orzeczenia SAOS), `get_case` (treść orzeczenia), `health` (status usługi).
 
 ## Dane i kod
